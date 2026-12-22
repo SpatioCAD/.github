@@ -14,6 +14,7 @@
 ## Public Repositories & Open-Source SDKs (MIT)
 
 - **[@spatiocad/react-bim-editor](https://github.com/SpatioCAD/react-bim-editor)** ([Live GitHub Pages Demo](https://spatiocad.github.io/react-bim-editor/)) — MIT-licensed React BIM editor & read-only 2D website floor plan component powered by SpatioCAD WebAssembly
+- **[chrome-extension](https://github.com/SpatioCAD/chrome-extension)** — MIT-licensed Manifest V3 Chrome Extension (Popup, Side Panel & full offline WebAssembly/WebGPU 2D/3D CAD & BIM workspace)
 - **[spatiocad-releases](https://github.com/SpatioCAD/spatiocad-releases)** — Public desktop & mobile installers for Windows, macOS, and Linux
 
 ## Community & Social Channels
