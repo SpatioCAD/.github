@@ -16,6 +16,14 @@
 - **[@spatiocad/react-bim-editor](https://github.com/SpatioCAD/react-bim-editor)** ([Live GitHub Pages Demo](https://spatiocad.github.io/react-bim-editor/)) — MIT-licensed React BIM editor & read-only 2D website floor plan component powered by SpatioCAD WebAssembly
 - **[spatiocad-releases](https://github.com/SpatioCAD/spatiocad-releases)** — Public desktop & mobile installers for Windows, macOS, and Linux
 
+## Community & Social Channels
+
+- **YouTube**: [@spatiocad-en](https://www.youtube.com/@spatiocad-en)
+- **LinkedIn**: [SpatioCAD on LinkedIn](https://www.linkedin.com/company/spatiocad/)
+- **X (Twitter)**: [@spatiocad](https://x.com/spatiocad)
+- **Instagram**: [@spatiocad](https://www.instagram.com/spatiocad/)
+- **Facebook**: [SpatioCAD — 2D/3D Interior CAD & AI](https://www.facebook.com/profile.php?id=61597948588641)
+
 ## More in Your Language
 
 [English](https://spatiocad.com) · [Deutsch](https://spatiocad.com/de) · [Español](https://spatiocad.com/es) · [Français](https://spatiocad.com/fr) · [Italiano](https://spatiocad.com/it) · [Polski](https://spatiocad.com/pl) · [Português](https://spatiocad.com/pt) · [Nederlands](https://spatiocad.com/nl) · [日本語](https://spatiocad.com/ja) · [한국어](https://spatiocad.com/ko) · [简体中文](https://spatiocad.com/zh) · [繁體中文](https://spatiocad.com/zh-TW) · [العربية](https://spatiocad.com/ar) · [Türkçe](https://spatiocad.com/tr)
